@@ -110,7 +110,7 @@ CREATE OR REPLACE STORAGE INTEGRATION ST_INT
 TYPE=EXTERNAL_STAGE
 STORAGE_PROVIDER=S3
 ENABLED=TRUE
-STORAGE_AWS_ROLE_ARN='arn:aws:iam::658424926864:role/AWS_data_ingestion'
+STORAGE_AWS_ROLE_ARN='arn:aws:iam:: fixhere:role/AWS_data_ingestion'
 STORAGE_ALLOWED_LOCATIONs=('s3://shrubankingsource/SourceFiles/SourceFiles/');
 
 desc integration st_int;
